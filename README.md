@@ -1,12 +1,12 @@
+
 # Hi there, I'm Santiago Vivas! 👋
 
 ### Computer Science & Systems Engineering Student
-
 **Universidad Nacional de Colombia · Bogotá, Colombia**
 
-\<p>
-&#x20; \<em>Exploring the intersection of Computer Science, Mathematics, Artificial Intelligence, and Cybersecurity.\</em>
-\</p>
+<p>
+  <em>Exploring the intersection of Computer Science, Mathematics, Artificial Intelligence, and Cybersecurity.</em>
+</p>
 
 ---
 
@@ -22,25 +22,31 @@ My long-term goal is to contribute to the development of intelligent and secure 
 
 ## 🔬 Research & Technical Interests
 
-My main areas of interest include:
-
-| Field                   | Areas of Exploration                                        |
-| ----------------------- | ----------------------------------------------------------- |
-| Artificial Intelligence | Machine Learning, Deep Learning, Intelligent Systems        |
-| Cybersecurity           | Secure Systems, Network Security, AI Security               |
-| Mathematics             | Linear Algebra, Calculus, Statistics, Optimization          |
-| Computer Science        | Algorithms, Data Structures, Computational Complexity       |
-| Systems Engineering     | Computer Architecture, Software Design, Systems Development |
+| Field | Areas of Exploration |
+|---|---|
+| Artificial Intelligence | Machine Learning, Deep Learning, Intelligent Systems |
+| Cybersecurity | Secure Systems, Network Security, AI Security |
+| Mathematics | Linear Algebra, Calculus, Statistics, Optimization |
+| Computer Science | Algorithms, Data Structures, Computational Complexity |
+| Systems Engineering | Computer Architecture, Software Design, Systems Development |
 
 ## 🛠️ Technologies & Tools
 
 ### Programming Languages
 
-\<p>   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+</p>
 
-### Development Environment
+### Development Tools
 
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+</p>
 
 ## 📚 Currently Learning
 
@@ -57,8 +63,6 @@ I'm continuously expanding my knowledge through academic coursework and independ
 I use GitHub to document my learning process, experiment with technical concepts, and develop projects that demonstrate my understanding of computer science.
 
 *Projects will be progressively added as they reach a documented and reproducible state.*
-
-\<!-- Add your best repositories here using GitHub's pinned repositories feature. -->
 
 ## 🎯 Long-Term Goals
 
@@ -77,10 +81,11 @@ I'm particularly interested in the role of science, mathematics, and engineering
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Building knowledge. Exploring ideas. Engineering solutions.\</strong>
-\</p>
+<p align="center">
+  <strong>Building knowledge. Exploring ideas. Engineering solutions.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<em>Always learning, always questioning.\</em>
-\</p>
+<p align="center">
+  <em>Always learning, always questioning.</em>
+</p>
+
